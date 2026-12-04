@@ -1,7 +1,7 @@
 //Time Complexity:O(n*m) :n->length of strs, m->length of each string
 //Space Complexity:O(n*m) 
 //Approach:
-// We have strings which are of same character but formas different words.TO find out relation i find prime product of that string.
+// We have strings which are of same character but forms different words.To find out relation i find prime product of that string.
 // If a primeproduct of that string exists in map i will add to the correspondng list else i will make a new entry to that map with the prime product.
 // I have used BigInteger to avoid overflow, if are calculating pprime product for a large string primrproduct would be higher which can overflow.
 // I will return all set of list in map each grouped by primeproduct.
