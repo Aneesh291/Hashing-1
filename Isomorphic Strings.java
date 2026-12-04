@@ -4,8 +4,8 @@
 // Any problem you faced while coding this :No
 
 // Your code here along with comments explaining your approach
-//I iterate through each Character in string check it exists in mapif not i makea new entry with that charcter in s string value as corresponding character in t string.
-// If a key already exists i will check wheather the value of that key is not same as current t character if not returns false, esle if finds for next ket key.
+//I iterate through each Character in string check it exists in mapif not i make a new entry with that charcter in s string value as corresponding character in t string.
+// If a key already exists i will check wheather the value of that key is not same as current t character if not returns false, else if finds for next key.
 // I also make sure that no single value shares multiple keys , so maintains a 2nd map which stores t characters as keys and s characters as values
 // I will perfom Step-1,Step-2 for 2nd map too so that it return true only if there exists perfect key value pairs. 
 class Solution {
